@@ -1,0 +1,23 @@
+<!-- AndroidManifest.xml -->
+
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<!-- Required for writing files (screenshots/videos) to internal storage -->
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<!-- Required for reading files -->
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+<!-- Required to ensure background polling works reliably -->
+<uses-permission android:name="android.permission.WAKE_LOCK" /> 
+
+<application
+    ... >
+    <activity
+        android:name=".MainActivity"
+        android:exported="true">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity>
+</application>
